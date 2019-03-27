@@ -1,3 +1,4 @@
+```
 <!DOCTYPE html>
 <html>
 <head>
@@ -162,3 +163,4 @@ document.querySelector('body').appendChild(a)</script>
 </footer>
 </body>
 </html>
+```
